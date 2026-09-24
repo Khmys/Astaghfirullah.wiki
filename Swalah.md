@@ -1,4 +1,4 @@
-*Kanuni kubwa*
+**Kanuni kubwa**
 
 Mtume ﷺ alisema:
 
@@ -14,7 +14,7 @@ Kwa hiyo tutajifunza Swalaah kwa kufuata mfano wa Mtume ﷺ.
 
 ---
 
-SEHEMU YA KWANZA: KABLA YA SWALAAH
+>SEHEMU YA KWANZA: KABLA YA SWALAAH>
 
 Kabla hujaingia katika Swalaah, mambo haya yanatakiwa kuangaliwa:
 
@@ -32,19 +32,23 @@ Allah Anasema:
 
 — Al-Maa'idah 5:6
 
-2. Mavazi na sehemu ya Swalaah viwe na twahara
+
+>2. Mavazi na sehemu ya Swalaah viwe na twahara>
 
 Muislamu aswali akiwa amefunika 'Awrah yake na sehemu ya kuswalia iwe safi kutokana na najasa.
 
-3. Wakati wa Swalaah uwe umeingia
+
+>3. Wakati wa Swalaah uwe umeingia>
 
 Kwa mfano, Magharibi haiswaliwi kabla ya wakati wake kuingia.
 
-4. Kuelekea Qiblah
+
+>4. Kuelekea Qiblah>
 
 Uelekee Al-Ka'bah ukiwa unaweza.
 
-5. Niyyah
+
+>5. Niyyah>
 
 Niyyah ni nia iliyomo moyoni ya kuswali Swalaah fulani.
 
@@ -57,15 +61,16 @@ Huhitaji kusema kwa ulimi:
 Hukuthibiti kutoka kwa Mtume ﷺ kwamba alikuwa akitamka nia hiyo kwa ulimi.
 
 
----
+-----
 
-SEHEMU YA PILI: NGUZO ZA SWALAAH
+>SEHEMU YA PILI: NGUZO ZA SWALAAH>
 
 Hizi ni sehemu ambazo Swalaah haiwezi kuwa sahihi bila kutekelezwa.
 
 Nitazipanga katika mfumo ambao utakapojifunza Swalaah utaweza kuzifuatilia moja baada ya nyingine.
 
-1. Kusimama kwa anayeweza
+
+>1. Kusimama kwa anayeweza>
 
 Katika Swalaah ya faradhi, mtu mwenye uwezo anatakiwa kusimama.
 
@@ -82,9 +87,9 @@ Allah Anasema:
 Mgonjwa asiyeweza kusimama ana ruhusa kuswali kwa namna anavyoweza.
 
 
----
+-----
 
-2. Takbiiratul-Ihraam
+>2. Takbiiratul-Ihraam>
 
 Kuanza Swalaah kwa kusema:
 
@@ -99,7 +104,7 @@ Hii ndiyo Takbiir inayomwingiza mtu ndani ya Swalaah.
 
 ---
 
-3. Kusoma Al-Faatihah
+>3. Kusoma Al-Faatihah>
 
 Katika kila Rakaaah ya Swalaah, Al-Faatihah inapaswa kusomwa.
 
@@ -138,16 +143,16 @@ Siraatal-ladhiina an'amta 'alayhim ghayril-maghduubi 'alayhim wa lad-dhaalliin.
 
 
 
-Kisha:
+>Kisha:>
 
 > Aamiin
 
 
 
 
----
+-----
 
-4. Rukuu'
+>4. Rukuu'>
 
 Baada ya kusoma, unaingia rukuu.
 
@@ -162,9 +167,9 @@ Kisha unarukuu.
 Mgongo uwe umenyooka kadiri uwezavyo.
 
 
----
+-----
 
-5. Kuinuka kutoka Rukuu'
+>5. Kuinuka kutoka Rukuu'>
 
 Unainuka ukisema:
 
