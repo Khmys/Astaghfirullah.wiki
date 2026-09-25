@@ -1,8 +1,8 @@
-TOFAUTI KATI YA MALENGO NA MFUMO
+**TOFAUTI KATI YA MALENGO NA MFUMO**
 
 Tambua kwamba mfumo wowote haujengwi kwa siku moja.
 
-Ili uweze kutengeneza MFUMO UNAOFANYA KAZI, unahitaji kuupitia katika maboresho mbalimbali mpaka ufikie hali nzuri ya utendaji.
+Ili uweze kutengeneza **MFUMO UNAOFANYA KAZI,** unahitaji kuupitia katika maboresho mbalimbali mpaka ufikie hali nzuri ya utendaji.
 
 Mfumo unaweza kuanza ukiwa dhaifu, ukagundua mapungufu yake, ukaufanyia marekebisho, ukajaribu tena, ukaboresha zaidi, na hatimaye ukawa mfumo unaoweza kufanya kazi kwa ufanisi.
 
@@ -14,14 +14,14 @@ Lakini kabla ya kujenga mfumo, lazima mtu aelewe kwanza tofauti kati ya MFUMO na
 
 ---
 
-TOFAUTI KUBWA NI HII:
+**TOFAUTI KUBWA NI HII:**
 
 «Lengo ni unapotaka kufika.
 Mfumo ni namna unavyofanya kazi kila siku ili ufike huko.»
 
 ---
 
-1. LENGO NI NINI?
+**1. LENGO NI NINI?**
 
 Lengo (Goal) ni matokeo unayotaka kuyapata katika kipindi fulani.
 
@@ -39,7 +39,7 @@ Lengo linajibu swali:
 
 ---
 
-2. MFUMO NI NINI?
+**2. MFUMO NI NINI?**
 
 Mfumo (System) ni utaratibu unaourudia mara kwa mara unaokusogeza kuelekea kwenye lengo.
 
@@ -66,7 +66,7 @@ Utaratibu wa kupata, kuweka na kulinda fedha = Mfumo.
 ---
 
 
-MFANO RAHISI WA KUELEWA
+**MFANO RAHISI WA KUELEWA**
 
 Fikiria unasafiri kutoka Mwanza kwenda Dar es Salaam.
 
@@ -98,7 +98,7 @@ Lakini swali linakuwa:
 
 ---
 
-LENGO BILA MFUMO
+**LENGO BILA MFUMO**
 
 Mtu anaweza kusema:
 
@@ -121,7 +121,7 @@ Kwa sababu kutamani matokeo si sawa na kuwa na mfumo wa kuyazalisha matokeo hayo
 
 ---
 
-MFUMO BILA LENGO
+**MFUMO BILA LENGO**
 
 Na upande mwingine, mtu anaweza kuwa na mfumo mzuri lakini hajui anauelekea wapi.
 
@@ -171,7 +171,7 @@ Fikiria pia:
 
 ---
 
-MFUMO HAUJENGWI SIKU MOJA
+**MFUMO HAUJENGWI SIKU MOJA**
 
 Hili ni jambo muhimu sana kulielewa.
 
@@ -205,7 +205,7 @@ Kisha boresha mfumo.
 
 ---
 
-MFUMO UNAWEZA KUJENGA TABIA
+**MFUMO UNAWEZA KUJENGA TABIA**
 
 Mfumo ukirudiwa mara kwa mara, unasaidia kujenga tabia.
 
@@ -245,7 +245,7 @@ Matokeo
 
 ---
 
-MFANO WA IBADA
+**MFANO WA IBADA**
 
 Mtu anaweza kuwa na lengo:
 
@@ -267,7 +267,7 @@ Anahitaji mfumo wa maisha unaomsaidia kutekeleza lengo hilo.
 
 ---
 
-MFANO WA KUJIFUNZA
+**MFANO WA KUJIFUNZA**
 
 Lengo:
 
@@ -299,7 +299,7 @@ Mfumo umeboreshwa.
 
 ---
 
-KWA HIYO, USIPIME MAISHA KWA MALENGO PEKEE
+**KWA HIYO, USIPIME MAISHA KWA MALENGO PEKEE**
 
 Usijiulize tu:
 
@@ -317,7 +317,7 @@ Lakini ukitengeneza mfumo unaoweza kuufuata, kuupima na kuuboresha, hatua ndogo 
 
 ---
 
-HITIMISHO
+**HITIMISHO**
 
 «Lengo ni unapotaka kufika.»
 
