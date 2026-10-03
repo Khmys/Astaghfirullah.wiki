@@ -1,6 +1,6 @@
+### Mtego wa Umasikini Tuliorithishwa Huu ni mtego wa umasikini ambao umeimarishwa zaidi na unazidi kuwa na kasi kubwa sana.
 
-
-### 1\. Mtego wa Umasikini Uliojificha Katika Dhana ya Kujitegemea
+# 1\. Mtego wa Umasikini Uliojificha Katika Dhana ya Kujitegemea
 
 Huu ni mtego wa umasikini ambao umeimarishwa zaidi na unaendelea kuongezeka kwa kasi kubwa sana. Mtego huu umejificha nyuma ya dhana ya kujitegemea, ambapo mtu anapomaliza shule na kubaki nyumbani, baba yake humwambia:
 
