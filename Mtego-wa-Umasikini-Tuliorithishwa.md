@@ -80,9 +80,9 @@ Tunaweza kujifunza mfano wa mchwa. Kila mchwa ana jukumu lake, lakini kwa kufany
 
 Vivyo hivyo, familia inaweza kujiwekea mfumo ambao kila mmoja anachangia kwa namna inayolingana na uwezo wake.
 
-Tatizo linatokea pale ambapo kila mtu anataka kuonekana, kutambuliwa na kujenga mafanikio yake binafsi bila kuthamini mchango wa wengine.
+>Tatizo linatokea pale ambapo kila mtu anataka kuonekana, kutambuliwa na kujenga mafanikio yake binafsi bila kuthamini mchango wa wengine.
 
-Mtu anaweza kudharau kazi ya ndugu yake kwa sababu tu haionekani kuwa na hadhi kubwa, bila kutambua kwamba mchango huo unaweza kuwa muhimu sana katika maendeleo ya familia.
+**Mtu anaweza kudharau kazi ya ndugu yake kwa sababu tu haionekani kuwa na hadhi kubwa, bila kutambua kwamba mchango huo unaweza kuwa muhimu sana katika maendeleo ya familia.**
 
 Kwa hiyo, ni muhimu kuheshimu kila taaluma, kila kipaji na kila mchango unaosaidia kufikia malengo ya pamoja.
 
