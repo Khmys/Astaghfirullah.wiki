@@ -96,9 +96,9 @@ Kwa mfano, Donald Trump amekuwa akihusisha baadhi ya wanafamilia wake katika shu
 
 Hii inatukumbusha kwamba hata katika mifumo inayosisitiza umiliki binafsi na ushindani, ushirikiano unaweza kuwa na nafasi muhimu.
 
-Ushirikiano si kinyume cha kujitegemea. Badala yake, unaweza kuwa mojawapo ya njia za kufikia malengo ya mtu binafsi na ya pamoja.
+>Ushirikiano si kinyume cha kujitegemea. Badala yake, unaweza kuwa mojawapo ya njia za kufikia malengo ya mtu binafsi na ya pamoja.
 
-Mtu anaweza kuwa na biashara yake mwenyewe, lakini akashirikiana na wengine katika mitaji, maarifa, uzalishaji, usambazaji na masoko.
+>Mtu anaweza kuwa na biashara yake mwenyewe, lakini akashirikiana na wengine katika mitaji, maarifa, uzalishaji, usambazaji na masoko.
 
 Hivyo, mafanikio ya biashara hayapaswi kupimwa kwa umiliki pekee, bali pia kwa uwezo wa kuunda mfumo unaoweza kuendelea kufanya kazi hata pale mwanzilishi anapokuwa hayupo.
 
@@ -112,11 +112,11 @@ Unahitaji watu. Unahitaji umoja. Unahitaji kujifunza kutoka kwa wengine na kukub
 
 Hapo ndipo tunapoweza kuona umuhimu wa ushirikiano katika kujenga maendeleo ya kiuchumi na kijamii.
 
-Hakuna ubaya katika mzazi kumfundisha mtoto wake kujitegemea. Lakini ni muhimu kutofautisha kati ya kumfundisha mtoto kuwa na uwajibikaji na kumwacha akabiliane na changamoto zote bila maarifa, mwongozo au msaada.
+**Hakuna ubaya katika mzazi kumfundisha mtoto wake kujitegemea. Lakini ni muhimu kutofautisha kati ya kumfundisha mtoto kuwa na uwajibikaji na kumwacha akabiliane na changamoto zote bila maarifa, mwongozo au msaada.**
 
-Kauli kama "Nenda kajitegemee" au "Nenda kajitafutie" inaweza kuwa na maana nzuri ikiwa inaambatana na maandalizi, elimu ya fedha, ujuzi, maadili ya kazi na mfumo wa kumwezesha mtu kusimama mwenyewe.
+Kauli kama "Nenda kajitegemee" au "Nenda kajitafutie" inaweza kuwa na maana nzuri ikiwa inaambatana na maandalizi, elimu ya fedha, ujuzi, maadili ya kazi na **mfumo wa kumwezesha mtu kusimama mwenyewe.**
 
-Lakini ikiwa kauli hiyo inamaanisha kuvunja kabisa ushirikiano na kuacha kila mmoja apambane peke yake, familia inaweza kupoteza fursa ya kujenga maendeleo ya pamoja.
+>Lakini ikiwa kauli hiyo inamaanisha kuvunja kabisa ushirikiano na kuacha kila mmoja apambane peke yake, familia inaweza kupoteza fursa ya kujenga maendeleo ya pamoja.
 
 ### 8\. Matokeo ya Kila Mtu Kujenga Maisha Yake Peke Yake
 
@@ -126,17 +126,17 @@ Mmoja anakuwa daktari, mwingine muuguzi, mwingine mwalimu, mwingine askari mager
 
 Kila mmoja anaweza kuwa na taaluma nzuri na kipato chake, lakini familia ikakosa mfumo wa kutumia maarifa, taaluma na vipato hivyo kwa ajili ya maendeleo ya pamoja.
 
-Wakati mwingine, uwezo pekee wa kifamilia unaoonekana ni kuchangishana fedha wakati wa misiba au matatizo mengine ya dharura.
+>Wakati mwingine, uwezo pekee wa kifamilia unaoonekana ni kuchangishana fedha wakati wa misiba au matatizo mengine ya dharura.
 
 Hali hii inaonyesha kwamba kuwa na watu wengi wenye taaluma na vipato katika familia hakumaanishi moja kwa moja kuwa familia hiyo ina mfumo wa pamoja wa maendeleo.
 
 Familia inaweza kuwa na madaktari, walimu, wahandisi, wafanyabiashara na wataalamu wengine, lakini ikakosa mpango wa pamoja wa kuwekeza, kujenga nyumba, kununua ardhi, kuanzisha biashara au kusaidiana kielimu.
 
-Hapa ndipo umuhimu wa kuanzisha mifumo ya ushirikiano unapojitokeza.
+**Hapa ndipo umuhimu wa kuanzisha mifumo ya ushirikiano unapojitokeza.**
 
-Familia inaweza kuunda vikundi vya kuweka akiba, kuanzisha biashara za pamoja, kushirikiana katika elimu ya watoto na kupanga uwekezaji wa muda mrefu. Mifumo hiyo inapaswa kuwa na uwazi, makubaliano, utunzaji wa kumbukumbu na uwajibikaji ili kulinda haki za kila mshiriki.
+>Familia inaweza kuunda vikundi vya kuweka akiba, kuanzisha biashara za pamoja, kushirikiana katika elimu ya watoto na kupanga uwekezaji wa muda mrefu. Mifumo hiyo inapaswa kuwa na uwazi, makubaliano, utunzaji wa kumbukumbu na uwajibikaji ili kulinda haki za kila mshiriki.
 
-Lengo si kuondoa uhuru wa mtu binafsi, bali ni kujenga uwezo wa familia kutumia nguvu, maarifa na rasilimali zake kwa manufaa ya wote.
+**Lengo si kuondoa uhuru wa mtu binafsi, bali ni kujenga uwezo wa familia kutumia nguvu, maarifa na rasilimali zake kwa manufaa ya wote.**
 
 ### 9\. Hitimisho: Kujitegemea Bila Kuvunja Umoja
 
@@ -144,7 +144,7 @@ Mtego mkubwa tunaopaswa kuutafakari ni pale tunapochukulia kujitegemea kuwa ni k
 
 Kujitegemea kwa kweli kunaweza kuambatana na kusaidiana, kushirikiana na kujenga mifumo inayowezesha kila mmoja kukua.
 
-Familia inapokuwa na watu wenye taaluma na vipaji tofauti, inaweza kutumia tofauti hizo kama fursa ya kujenga maendeleo.
+**Familia inapokuwa na watu wenye taaluma na vipaji tofauti, inaweza kutumia tofauti hizo kama fursa ya kujenga maendeleo.**
 
 Mtu mmoja anaweza kuwa na maarifa ya biashara, mwingine akawa na ujuzi wa uhasibu, mwingine akawa na uwezo wa kusimamia uzalishaji na mwingine akawa na uwezo wa kutafuta masoko.
 
