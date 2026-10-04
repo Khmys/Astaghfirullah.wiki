@@ -1,5 +1,6 @@
 ### Mtego wa Umasikini Tuliorithishwa Huu ni mtego wa umasikini ambao umeimarishwa zaidi na unazidi kuwa na kasi kubwa sana.
 
+
 # 1\. Mtego wa Umasikini Uliojificha Katika Dhana ya Kujitegemea
 
 Huu ni mtego wa umasikini ambao umeimarishwa zaidi na unaendelea kuongezeka kwa kasi kubwa sana. Mtego huu umejificha nyuma ya dhana ya kujitegemea, ambapo mtu anapomaliza shule na kubaki nyumbani, baba yake humwambia:
@@ -13,6 +14,7 @@ Nisikilize nikwambie: Kujitegemea hakumaanishi kwenda peke yako, kuwa mwenyewe, 
 Kujitegemea ni uwezo wa akili kutambua wewe ni nani, unapaswa kufanya nini, una wajibu gani na unapaswa kuutekeleza kwa namna gani.
 
 Kujitegemea si lazima kumaanishe kutengeneza kitu chako peke yako au kufanya kila jambo kwa uwezo wako binafsi. Bali ni uwezo wa kuchambua mambo yanayotokea katika jamii, kutambua matatizo yaliyopo na kushirikiana na wengine kutafuta suluhisho la matatizo hayo.
+
 
 ### 2\. Siri ya Mafanikio ya Matajiri Duniani
 
@@ -29,6 +31,7 @@ Wakati mtu mmoja anatangazwa na kutambulika kama uso wa kampuni au biashara, nyu
 Kwa hiyo, kile tunachokiona kwa mtu mmoja mbele yetu kinaweza kuwa matokeo ya juhudi za watu wengi wanaofanya kazi kwa pamoja.
 
 Mafanikio ya mtu mmoja yanaweza kuwa matokeo ya mfumo mzima wa ushirikiano.
+
 
 ### 3\. Umoja Katika Familia na Biashara
 
@@ -50,6 +53,7 @@ Mtu anapojaribu kubeba kila jukumu mwenyewe, anaweza kukutana na changamoto nyin
 
 Hali hii inaweza kuwa kubwa zaidi pale ambapo biashara haina mfumo imara wa uongozi, uwajibikaji na ushirikiano.
 
+
 ### 4\. Mfumo wa Familia Usiohusisha Watu Wake
 
 Moja ya changamoto zinazoweza kujitokeza katika familia ni pale mtu anapoanzisha biashara au kupata mafanikio, lakini watu wengine wa familia hawapati nafasi ya kushiriki katika mfumo huo.
@@ -63,6 +67,7 @@ Ikiwa kila mmoja anahisi kwamba anapaswa kujitafutia maisha yake mwenyewe bila k
 Hata hivyo, ushirikiano wa familia haupaswi kumaanisha kwamba kila ndugu apewe nafasi bila kuzingatia uwezo, uaminifu, taaluma na uwajibikaji wake. Badala yake, ni muhimu kujenga mfumo unaotoa nafasi kwa kila mmoja kuchangia kulingana na uwezo wake.
 
 Familia inapokuwa na malengo ya pamoja, uaminifu na uwajibikaji, inaweza kuwa na msingi imara wa kujenga na kuendeleza mali.
+
 
 ### 5\. Nguvu ya Umoja na Kutambua Vipaji
 
@@ -86,6 +91,7 @@ Vivyo hivyo, familia inaweza kujiwekea mfumo ambao kila mmoja anachangia kwa nam
 
 Kwa hiyo, ni muhimu kuheshimu kila taaluma, kila kipaji na kila mchango unaosaidia kufikia malengo ya pamoja.
 
+
 ### 6\. Umoja Katika Mifumo ya Biashara
 
 Tunapozungumzia biashara kubwa na mifumo ya kiuchumi, ni muhimu kuelewa kwamba biashara nyingi huendeshwa kwa ushirikiano wa watu mbalimbali, wawekezaji, wafanyakazi, washauri na viongozi.
@@ -102,6 +108,7 @@ Hii inatukumbusha kwamba hata katika mifumo inayosisitiza umiliki binafsi na ush
 
 Hivyo, mafanikio ya biashara hayapaswi kupimwa kwa umiliki pekee, bali pia kwa uwezo wa kuunda mfumo unaoweza kuendelea kufanya kazi hata pale mwanzilishi anapokuwa hayupo.
 
+
 ### 7\. Ukombozi wa Kweli Kutokana na Umasikini
 
 Usidanganyike, ndugu yangu, kwamba kufanya kila jambo peke yako ndiyo njia pekee ya kutoka katika umasikini.
@@ -117,6 +124,7 @@ Hapo ndipo tunapoweza kuona umuhimu wa ushirikiano katika kujenga maendeleo ya k
 Kauli kama "Nenda kajitegemee" au "Nenda kajitafutie" inaweza kuwa na maana nzuri ikiwa inaambatana na maandalizi, elimu ya fedha, ujuzi, maadili ya kazi na **mfumo wa kumwezesha mtu kusimama mwenyewe.**
 
 >Lakini ikiwa kauli hiyo inamaanisha kuvunja kabisa ushirikiano na kuacha kila mmoja apambane peke yake, familia inaweza kupoteza fursa ya kujenga maendeleo ya pamoja.
+
 
 ### 8\. Matokeo ya Kila Mtu Kujenga Maisha Yake Peke Yake
 
@@ -138,6 +146,7 @@ Familia inaweza kuwa na madaktari, walimu, wahandisi, wafanyabiashara na wataala
 
 **Lengo si kuondoa uhuru wa mtu binafsi, bali ni kujenga uwezo wa familia kutumia nguvu, maarifa na rasilimali zake kwa manufaa ya wote.**
 
+6
 ### 9\. Hitimisho: Kujitegemea Bila Kuvunja Umoja
 
 Mtego mkubwa tunaopaswa kuutafakari ni pale tunapochukulia kujitegemea kuwa ni kujitenga na wengine, badala ya kuwa na uwezo wa kufanya maamuzi, kuwajibika na kushirikiana kwa hiari.
